@@ -23,16 +23,6 @@
     "main_url": "https://t4pts.xx88.one/register.html",
     "messenger_url": "https://t4pts.xx88.one/register.html"
   },
-  "xx88pro.us": {
-    "main_url": "https://www.xx88.one/register?affiliateCode=xx88e11e17qc",
-    "messenger_url": "https://www.xx88.one/register?affiliateCode=xx88e11e17qc",
-    "telegram_url": "https://www.xx88.one/register?affiliateCode=xx88e11e17qc"
-  },
-  "www.xx88pro.us": {
-    "main_url": "https://www.xx88.one/register?affiliateCode=xx88e11e17qc",
-    "messenger_url": "https://www.xx88.one/register?affiliateCode=xx88e11e17qc",
-    "telegram_url": "https://www.xx88.one/register?affiliateCode=xx88e11e17qc"
-  },
   "xxqt.net": {
     "main_url": "https://a",
     "messenger_url": "https://a",
@@ -60,5 +50,13 @@
     "main_url": "https://yhzt6.mm88666.com/register.html",
     "messenger_url": "https://yhzt6.mm88666.com/register.html",
     "telegram_url": "https://yhzt6.mm88666.com/register.html"
+  },
+  "xx88pro.us": {
+    "main_url": "https://ewejo.xx88.one/register.html",
+    "messenger_url": "https://ewejo.xx88.one/register.html"
+  },
+  "www.xx88pro.us": {
+    "main_url": "https://ewejo.xx88.one/register.html",
+    "messenger_url": "https://ewejo.xx88.one/register.html"
   }
 }
